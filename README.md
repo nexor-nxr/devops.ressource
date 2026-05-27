@@ -1233,5 +1233,5 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 ---
 
 <p align="center">
-  Fait avec ❤️ pour la communauté DevOps francophone
+  Fait avec ❤️ pour la communauté DevOps SÉNÈGALAISE par DJIBRIL
 </p>
